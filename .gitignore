@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Dataset files
+data/raw/*
+data/processed/*
+
+# Keep directory placeholders and manifest
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Tokenizer artifacts
+tokenizer/*.model
+tokenizer/*.vocab
+
+# Temporary files
+*.log
+.DS_Store

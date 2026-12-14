@@ -1,0 +1,5 @@
+filename,category,source,license,notes
+tamilwiki_extracted.txt,modern,Naveen934/TamilWiki,CC-BY-SA-3.0,Hugging Face dataset
+thirukkural.txt,classical,Project Madurai,VERIFY,Check individual work terms
+sangam_texts.txt,classical,Project Madurai,VERIFY,Check individual work terms
+silappathikaram.txt,classical,Project Madurai,VERIFY,Check individual work terms
